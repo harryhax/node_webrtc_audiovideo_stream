@@ -1,6 +1,6 @@
 # WebRTC Audio + Video Streaming
 
-A minimal WebRTC demo with a host broadcasting audio and video to a single viewer, using WebSockets for signaling.
+A minimal WebRTC demo written in node with a host broadcasting audio and video to a single viewer, using WebSockets for signaling.
 
 ## How It Works
 
